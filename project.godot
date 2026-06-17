@@ -1,0 +1,24 @@
+; Engine configuration file.
+; Created for Godot 4.6.
+
+config_version=5
+
+[application]
+
+config/name="Cartoon Kart MVP"
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.6", "Mobile")
+config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/handheld/orientation=1
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="mobile"
+environment/defaults/default_clear_color=Color(0.55, 0.78, 1, 1)
